@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Memorium needs to monitor keyboard and mouse events to capture context.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Memorium needs microphone access for Voice Mode.</string>
+	<key>NSInputMonitoringUsageDescription</key>
+	<string>Memorium uses global shortcuts and low-latency click detection to anchor your memories; Input Monitoring access is required.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>

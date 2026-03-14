@@ -1,0 +1,87 @@
+# OS-specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+.vite/
+
+# Rust
+target/
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# Project specific
+models/
+memorium_tauri/backend/models/
+memorium_tauri/gui/src-tauri/target/
+memorium_tauri/gui/src-tauri/gen/
+memorium_tauri/backend/space_clip_test*
+memorium_tauri/backend/build/
+.memorium/
+.cache/
+.pytest_cache/
+.ruff_cache/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.faiss
+*.spec
+bin/
+binaries/
+.venv/
+captures/
+labels.txt
+space_clip_test.py
+*.dmg
+*.app
+*.pkg
+*.zip
+*.tar.gz
+*.a
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+space_clip-aarch64-apple-darwin
+space_clip-x86_64-apple-darwin

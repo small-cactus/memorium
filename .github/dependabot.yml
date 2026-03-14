@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/client"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/memorium_tauri/gui"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "pip"
+    directory: "/memorium_tauri/backend"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "cargo"
+    directory: "/memorium_tauri/gui/src-tauri"
+    schedule:
+      interval: "weekly"

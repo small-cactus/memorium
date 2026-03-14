@@ -1,0 +1,15 @@
+torch
+numpy
+Pillow
+timm
+
+mlx
+mlx-vlm
+transformers
+sentence-transformers
+huggingface_hub
+rich
+# macOS specific
+pyobjc-framework-Vision
+pyobjc-framework-Quartz
+pyobjc-framework-Cocoa
